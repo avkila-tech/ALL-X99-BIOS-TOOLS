@@ -4,7 +4,7 @@
 
 [![Discord](https://img.shields.io/badge/Discord-avkila_in_miyconst-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6tFZayphc)
 
-[![Instagram](https://img.shields.io/badge/Instagram-i__hate__ads__like__everyone-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/i_hate_ads_like_everyone)
+[![Instagram](https://img.shields.io/badge/Instagram-avkila.tech-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/avkila.tech)
 
 ---
 
@@ -70,6 +70,7 @@
 * **04.07.2026:** I have added some badges so its easier to navigate through the readme file. No tool update or anything new. I won't be adding this to the releases.
 * **04.07.2026:** Emergency cleanup is done. None of the files pose a threat in any AV. Please do NOT use the old commits. Wapomi is completely harmless in 2026 but its still a malware. 
 * **09.07.2026:** Enjoyed my birthday event. I just noticed I forgot to rename "neoprogrammer" to "asprogrammer" in readme.md file. Fixed. Files are still safe to use.
+* **20.11.2026:** Readme fix.
 
 ---
 
